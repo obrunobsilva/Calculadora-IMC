@@ -1,16 +1,34 @@
-# calculadora_imc
+# Calculadora de IMC
 
-A new Flutter project.
+Aplicativo em **Flutter** que calcula o Índice de Massa Corporal (IMC) a partir do peso e da altura informados e mostra a classificação do resultado.
 
-## Getting Started
+Projeto desenvolvido durante os estudos de Flutter, trabalhando com formulários, validação de campos e atualização de estado com `setState`.
 
-This project is a starting point for a Flutter application.
+## Funcionalidades
 
-A few resources to get you started if this is your first Flutter project:
+- **Cálculo do IMC** a partir do peso (em kg) e da altura (em cm) informados pelo usuário
+- **Classificação do resultado** em seis faixas: abaixo do peso, peso ideal, sobrepeso e obesidade graus I, II e III, sempre exibindo o valor do IMC calculado
+- **Validação dos campos** com mensagens de aviso caso peso ou altura não sejam preenchidos
+- **Botão de reset** na barra superior para limpar os campos e voltar à mensagem inicial
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Tecnologias
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- [Flutter](https://flutter.dev) / Dart
+
+## Como rodar
+
+Pré-requisito: [Flutter SDK](https://docs.flutter.dev/get-started/install) instalado.
+
+```bash
+git clone https://github.com/obrunobsilva/Calculadora-IMC.git
+cd Calculadora-IMC
+flutter pub get
+flutter run
+```
+
+## Autor
+
+Desenvolvido por **Bruno Silva** — Flutter Developer | AI Engineer.
+
+- Instagram: [@obrunobsilva](https://instagram.com/obrunobsilva)
+- LinkedIn: [@obrunobsilva](https://www.linkedin.com/in/obrunobsilva)
